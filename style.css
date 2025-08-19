@@ -1,0 +1,126 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Título fora do quadro */
+.titulo-login {
+  position: absolute;         /* Permite posicionar livremente */
+  top: 100px;                  /* Distância do topo da tela */
+  width: 100%;                /* Ocupa toda a largura */
+  text-align: center;         /* Centraliza horizontalmente */
+  font-size: 100px;             /* TAMANHO do texto */
+  font-family: 'Courier New', monospace;          
+  color: #ffffff;             /* COR do texto */
+  font-weight: bold;          /* Negrito */
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8); /* Sombra */
+  z-index: 10;                /* Fica acima dos outros elementos */
+}
+
+
+/* Corpo da página */
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #000000;
+  font-family: Arial, sans-serif;
+  padding-top: 80px;
+}
+
+/* Container do formulário */
+.form-container {
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Formulário */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="password"] {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  transform-origin: center;
+}
+
+/* Inputs em foco */
+input[type="text"]:focus,
+input[type="password"]:focus {
+  transform: scale(1.05);
+  border-color: #6c63ff;
+  outline: none;
+}
+
+/* Animação inicial GSAP */
+form input,
+#entrar {
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+/* Botão */
+button {
+  padding: 10px;
+  font-size: 16px;
+  color: #fff;
+  background-color: #010006;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  transform-origin: center;
+}
+
+/* Classe para animação de carregamento (não usada agora) */
+button.loading {
+  animation: spin 0.7s linear infinite;
+}
+
+/* Animação de rotação (não usada agora) */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Logos lado a lado */
+.logo-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+/* Logo padrão */
+.logo {
+  max-width: 120px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Logo pequena e quadrada */
+.logo-pequena {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+}

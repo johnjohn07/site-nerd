@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #ffffff, #37373b);
+  font-family: 'Arial', sans-serif;
+  color: #000000;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+header {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+header h1 {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 2rem;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 6px #00000088;
+}
+
+header p {
+  font-size: 1.1rem;
+  color: #000000;
+  font-weight: bold;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 960px;
+}
+
+.card {
+  background: #020202;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+.card img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.1rem;
+  text-align: center;
+  color: #ffffff;
+  text-shadow: 1px 1px 4px #000;
+}
+
+.card p {
+  margin: 0 0 15px 0;
+  color: #ffffff;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.card button {
+  background-color: #b1b1b2;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.card button:hover {
+  background-color: #554fcc;
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 0.9rem;
+  color: #141111;
+  text-align: center;
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px; /* espaço entre os cards */
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* empurra o botão para baixo */
+  width: 250px; /* ou o tamanho que quiser */
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.card img {
+  height: 150px;
+  object-fit: cover;
+}
+
+.card p {
+  min-height: 20px; /* ajusta conforme necessidade */
+}
